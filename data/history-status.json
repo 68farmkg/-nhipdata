@@ -1,1 +1,1 @@
-{"at":"2026-12-11T02:50:12.685Z","ok":true,"mapping":{"date":"tradingDate","buyQ":"buyVol","sellQ":"sellVol","buyV":"buyVal","sellV":"sellVal"},"failed":0,"symbolsWithData":1516,"days":286,"firstDay":"2025-10-16","lastDay":"2026-12-10","newDays":257}
+{"at":"2026-12-12T02:45:12.946Z","ok":true,"mapping":{"date":"tradingDate","buyQ":"buyVol","sellQ":"sellVol","buyV":"buyVal","sellV":"sellVal"},"failed":0,"symbolsWithData":1516,"days":287,"firstDay":"2025-10-16","lastDay":"2026-12-11","newDays":258}
